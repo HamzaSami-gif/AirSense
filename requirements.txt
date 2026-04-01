@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+scikit-learn
+pandas
+numpy
+statsmodels
+mlxtend
+prefect
+deepchecks
+pytest
+httpx
+joblib
+loguru
+python-dotenv
