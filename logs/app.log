@@ -80,3 +80,15 @@
 2026-04-02 22:15:46.381 | INFO     | app.utils:load_model:12 - Model loaded: models/saved/label_encoder.joblib
 2026-04-02 22:15:46.381 | INFO     | app.utils:load_model:12 - Model loaded: models/saved/best_hours.joblib
 2026-04-02 22:15:46.613 | ERROR    | app.utils:load_model:15 - Failed to load model models/saved/arima.joblib: StringDtype.__init__() takes from 1 to 2 positional arguments but 3 were given
+2026-04-02 23:40:36.499 | INFO     | app.utils:load_model:12 - Model loaded: models/saved/classifier.joblib
+2026-04-02 23:40:50.395 | INFO     | app.utils:load_model:12 - Model loaded: models/saved/regressor.joblib
+2026-04-02 23:40:50.426 | INFO     | app.utils:load_model:12 - Model loaded: models/saved/scaler.joblib
+2026-04-02 23:40:50.658 | INFO     | app.utils:load_model:12 - Model loaded: models/saved/kmeans.joblib
+2026-04-02 23:40:50.669 | INFO     | app.utils:load_model:12 - Model loaded: models/saved/pca.joblib
+2026-04-02 23:40:50.700 | INFO     | app.utils:load_model:12 - Model loaded: models/saved/label_encoder.joblib
+2026-04-02 23:40:50.714 | INFO     | app.utils:load_model:12 - Model loaded: models/saved/best_hours.joblib
+2026-04-02 23:40:51.177 | INFO     | app.utils:load_model:12 - Model loaded: models/saved/arima.joblib
+2026-04-02 23:40:57.711 | INFO     | app.main:health:23 - Health check called
+2026-04-02 23:40:57.780 | INFO     | app.main:forecast:63 - Forecast for 3 steps generated
+2026-04-02 23:40:57.790 | INFO     | app.main:recommend:72 - Recommendation requested
+2026-04-02 23:40:57.822 | INFO     | app.main:upload_csv:48 - Uploaded file: test.csv, rows: 2
